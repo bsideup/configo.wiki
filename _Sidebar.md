@@ -1,10 +1,10 @@
 **Intro**
-* [Why Configo?](./Home-#Why)
-* [Usage](./Home-#Usage)
+* [Why Configo?](./Home#Why)
+* [Usage](./Home#Usage)
 
 **Installation**
-* [Docker image](./Installation-#Docker-image)
-* [Old-school](./Installation-#Old-school)
+* [Docker image](./Installation#Docker-image)
+* [Old-school](./Installation#Old-school)
 
 **Configuration**
 * [General](./Configuration)
