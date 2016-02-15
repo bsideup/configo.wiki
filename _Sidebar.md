@@ -10,7 +10,6 @@
 **Configuration**
 * [General](./Configuration)
 * [Logging](./Logging-configuration)
-* [Encryption](./Encryption)
 * Source types:
   * [URL](./URL-source)
   * [File](./File-source)
@@ -21,6 +20,10 @@
   * [DynamoDB](./DynamoDB-source)
   * [Vault](./Vault-source) :new:
 * [Supported formats](./Supported-formats)
+
+**Usage**
+* [Encryption](./Encryption)
+* [Templates](./Templates)
 
 **Examples**
 * [NodeJS app on Heroku](./Example-1)
