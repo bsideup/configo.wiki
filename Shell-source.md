@@ -7,5 +7,5 @@ This will execute a command and parse it.
 
 Example:
 ```bash
-CONFIGO_SOURCE_0='{"type": "shell", "format": "yaml", "command": "./my-source-plugin | grep MYAPP_"}'
+CONFIGO_SOURCE_0='{"type": "shell", "command": "./my-source-plugin | grep MYAPP_", "format": "properties"}'
 ```
