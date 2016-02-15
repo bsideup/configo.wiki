@@ -1,4 +1,4 @@
-You can optionally encrypt some configuration values with AES-128 CBC encryption. It also knows as Rijndael-128 algorithm. 
+You can optionally encrypt some configuration values with AES-128 CBC encryption. It also known as Rijndael-128 algorithm. 
 
 In that case, `CONFIGO_ENCRYPTION_KEY` **must be set** to the valid AES-128 key (16 bytes, aka 32 hex chars).
 
