@@ -3,6 +3,7 @@
 * [Usage](./Home#Usage)
 
 **Installation**
+* [Binaries](./Binaries)
 * [Docker image](./Installation#Docker-image)
 * [Old-school](./Installation#Old-school)
 
