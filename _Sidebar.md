@@ -12,11 +12,12 @@
 * Source types:
   * [URL](./URL-source)
   * [File](./File-source)
-  * [Shell](./Shell-source)
+  * [Shell](./Shell-source) :new:
   * [Redis](./Redis-source)
   * [Consul](./Consul-source)
   * [Etcd](./Etcd-source)
   * [DynamoDB](./DynamoDB-source)
+  * [Vault](./Vault-source) :new:
 * [Supported formats](./Supported-formats)
 
 **Examples**
