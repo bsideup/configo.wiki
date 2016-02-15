@@ -1,6 +1,6 @@
 **Intro**
-* [Why Configo?](./Intro-#Why)
-* [Usage](./Intro-#Usage)
+* [Why Configo?](./Home-#Why)
+* [Usage](./Home-#Usage)
 
 **Installation**
 * [Docker image](./Installation-#Docker-image)
