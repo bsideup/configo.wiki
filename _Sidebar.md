@@ -9,6 +9,7 @@
 
 **Configuration**
 * [General](./Configuration)
+* [Logging](./Logging-configuration)
 * Source types:
   * [URL](./URL-source)
   * [File](./File-source)
