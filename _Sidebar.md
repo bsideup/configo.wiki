@@ -17,3 +17,7 @@
   * [Etcd](./Etcd-source)
   * [DynamoDB](./DynamoDB-source)
 * [Supported formats](./Supported-formats)
+
+**Examples**
+* [NodeJS app on Heroku](./Example-1)
+* [Spring Boot Java app on AWS](./Example-2)
