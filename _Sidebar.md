@@ -10,6 +10,7 @@
 **Configuration**
 * [General](./Configuration)
 * [Logging](./Logging-configuration)
+* [Encryption](./Encryption)
 * Source types:
   * [URL](./URL-source)
   * [File](./File-source)
