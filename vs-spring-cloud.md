@@ -8,3 +8,4 @@ Spring Cloud Config (http://cloud.spring.io/spring-cloud-config/) provides serve
 
 ### When to choose Spring Cloud Config
 * You don't have an access to modify how your jar is being executed (like `java -jar app.jar`)
+* Environment variables doesn't suit your configuration needs
