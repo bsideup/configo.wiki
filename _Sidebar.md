@@ -26,8 +26,8 @@
 * [Templates](./Templates)
 
 **Configo vs others**
-* Confd
-* Spring Cloud Config 
+* [Confd](./vs-confd)
+* [Spring Cloud Config](./vs-spring-cloud) 
 
 **Examples**
 * [NodeJS app on Heroku](./Example-1)
