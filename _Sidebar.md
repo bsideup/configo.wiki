@@ -25,6 +25,10 @@
 * [Encryption](./Encryption)
 * [Templates](./Templates)
 
+**Configo vs others**
+* Confd
+* Spring Cloud Config 
+
 **Examples**
 * [NodeJS app on Heroku](./Example-1)
 * [Spring Boot Java app on AWS](./Example-2)
