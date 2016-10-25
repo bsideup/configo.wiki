@@ -26,20 +26,20 @@ You will have to download **Configo** executable first:
 
 On OS X
 ```bash
-curl -L https://github.com/zeroturnaround/configo/releases/download/v0.4.0/configo.darwin-amd64 >/usr/local/bin/configo && \
+curl -L https://github.com/zeroturnaround/configo/releases/download/v0.4.1/configo.darwin-amd64 >/usr/local/bin/configo && \
    chmod +x /usr/local/bin/configo
 ```
 
 On Linux
 ```bash
-curl -L https://github.com/zeroturnaround/configo/releases/download/v0.4.0/configo.linux-amd64 >/usr/local/bin/configo && \
+curl -L https://github.com/zeroturnaround/configo/releases/download/v0.4.1/configo.linux-amd64 >/usr/local/bin/configo && \
    chmod +x /usr/local/bin/configo
 ```
 
 On Windows (with Git bash)
 ```bash
 $ if [[ ! -d "$HOME/bin" ]]; then mkdir -p "$HOME/bin"; fi && \
-curl -L https://github.com/zeroturnaround/configo/releases/download/v0.4.0/configo.windows-amd64 > "$HOME/bin/configo.exe" && \
+curl -L https://github.com/zeroturnaround/configo/releases/download/v0.4.1/configo.windows-amd64 > "$HOME/bin/configo.exe" && \
 chmod +x "$HOME/bin/configo.exe"
 ```
 
