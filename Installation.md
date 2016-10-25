@@ -6,7 +6,7 @@ First, get the [[Binaries]].
 First, make sure that **Configo** is available inside your Docker image:
 
 ```docker
-RUN curl -L https://github.com/zeroturnaround/configo/releases/download/v0.4.0/configo.linux-amd64 >/usr/local/bin/configo && \
+RUN curl -L https://github.com/zeroturnaround/configo/releases/download/v0.4.1/configo.linux-amd64 >/usr/local/bin/configo && \
    chmod +x /usr/local/bin/configo
 ```
 
