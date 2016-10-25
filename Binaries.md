@@ -9,7 +9,7 @@ If you have Docker installed, run this command to build binaries for all platfor
 
 ```bash
 $ docker run -it --rm -v "$PWD":/go/src/github.com/zeroturnaround/configo \
-  -w /go/src/github.com/zeroturnaround/configo golang:1.5 make bootstrap build_all
+  -w /go/src/github.com/zeroturnaround/configo golang:1.7 make bootstrap build_all
 ```
 
 ## Option 4. Build it yourself (without Docker)
